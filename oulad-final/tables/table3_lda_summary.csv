@@ -1,0 +1,6 @@
+Quantity,Value
+Cross-validated accuracy,0.642
+Balanced accuracy,0.477
+Macro-F1,0.444
+Best-separated class pair,Distinction vs Withdrawn
+Most-overlapping class pair,Distinction vs Pass

@@ -1,0 +1,14 @@
+figure_file,suggested_caption
+00_analytic_map.png,Analytical map of the report pipeline.
+01_outcome_counts.png,Outcome distribution across the cleaned OULAD registrations.
+02_score_std_missingness_by_outcome.png,Structural missingness of score_std by final outcome.
+03_correlation_heatmap_core.png,Correlation heatmap of the five core behavioural variables used in the main analysis.
+04_pca_scree_cumulative.png,PCA scree plot and cumulative explained variance.
+05_pca_biplot.png,PCA biplot showing the first two principal components and variable directions.
+06_chi_square_qq.png,Chi-square Q-Q plot of squared Mahalanobis distances for the core behavioural variables.
+07_lda_biplot.png,LDA projection on the first two discriminant axes with variable directions.
+08_lda_cv_confusion_matrix.png,"Cross-validated LDA confusion matrix, normalized by true class."
+09_gmm_bic.png,BIC-based model selection across Gaussian mixture specifications.
+10_gmm_clusters_pca_space.png,Selected GMM clusters visualized in PCA space.
+11_gmm_parallel_coordinates.png,Cluster-wise standardized behavioural profiles.
+12_outlier_classical_vs_robust.png,Classical versus robust Mahalanobis distance comparison.

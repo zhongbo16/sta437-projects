@@ -1,0 +1,9 @@
+ID,Profile label,n,Share (%),Qualitative profile
+C1,Low-credit stable cluster,3006,11.6,"little repeat history, low credit load, later timing"
+C2,Early disengagers,1716,6.6,"little repeat history, below-average score, lower participation, earlier timing"
+C3,Mixed-profile cluster,2338,9.1,"little repeat history, high credit load, higher participation, later timing"
+C4,Very high-repeat cluster,671,2.6,"elevated previous attempts, high credit load"
+C5,High-credit steady progressors,1738,6.7,"little repeat history, high credit load, above-average score, higher participation, later timing"
+C6,Near-average cluster,11636,45.1,little repeat history
+C7,High-repeat high-load cluster,2535,9.8,"elevated previous attempts, high credit load"
+C8,Mixed-profile cluster 2,2180,8.4,"little repeat history, high credit load, lower participation, earlier timing"

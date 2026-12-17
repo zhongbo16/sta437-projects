@@ -1,0 +1,10 @@
+Statistic,Value,Interpretation
+Sample size n,25820,Very large sample for low-dimensional multivariate analysis.
+Number of variables in main analysis,5,Stable covariance estimation is plausible.
+Complete cases with all 6 numeric variables,23301,"Adding score_std would remove 2,519 observations."
+score_std missing rate,9.76%,Missingness is structural rather than random.
+Proportion of num_of_prev_attempts = 0,87.63%,Strong zero inflation and right skew.
+Skewness of num_of_prev_attempts,3.851,Strong departure from normality.
+Skewness of studied_credits,1.755,Long right tail; transformation is helpful.
+Negative avg_submission_date values,1.04%,Early submission exists and should not be treated as an error.
+Box's M test p-value,< 0.001,Equality of group covariance matrices is not supported.
